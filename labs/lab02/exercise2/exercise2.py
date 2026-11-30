@@ -1,4 +1,9 @@
 # Lab 02 Exercise 2: Kedai Order
+def calculate_discount (item_price,quantity):
+    subtotal = item_price * quantity
+    return subtotal
+
+    
 
 # Order 1
 item_price1 = 12.50
